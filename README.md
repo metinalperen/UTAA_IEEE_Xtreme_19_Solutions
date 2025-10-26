@@ -1,81 +1,80 @@
-# IEEE Xtreme 19 Solutions - Türk Hava Kurumu Üniversitesi
+# IEEE Xtreme 19 Solutions - Turkish Aeronautical Association University
 
-Bu repository, Türk Hava Kurumu Üniversitesi'ni temsil eden IEEE öğrenci kolu tarafından IEEE Xtreme 19 yarışmasında çözülen soruları içermektedir.
+This repository contains the problems solved by the IEEE student branch representing the Turkish Aeronautical Association University during the **IEEE Xtreme 19** competition.
 
-## 🏆 Başarılarımız
+## 🏆 Achievements
 
-- **Türkiye Sıralaması:** 12. sıra
-- **Dünya Sıralaması:** 746. sıra (Score: 1601.78)
-- **Yarışma:** IEEE Xtreme 19
-- **Temsil:** Türk Hava Kurumu Üniversitesi IEEE Öğrenci Kolu
+- **Turkey Ranking:** 12th place  
+- **World Ranking:** 746th place (Score: 1601.78)  
+- **Competition:** IEEE Xtreme 19  
+- **Representation:** Turkish Aeronautical Association University IEEE Student Branch  
 
-## 👥 Takım Üyeleri
+## 👥 Team Members
 
-- Gökberk Çeviker
-- Berkan Beren Usta
-- Poyraz Tuna Eraslan
-- Metin Alperen Uçan
-- Ozan Gacan
-- Kamil Aytug Atmaca
-- Buğra Arduç
+- Gökberk Çeviker  
+- Berkan Beren Usta  
+- Poyraz Tuna Eraslan  
+- Metin Alperen Uçan  
+- Ozan Gacan  
+- Kamil Aytug Atmaca  
+- Buğra Arduç  
 
+## 📁 Solved Problems
 
-## 📁 Çözülen Sorular
+### ✅ Successfully Solved Problems
 
-### ✅ Başarıyla Çözülen Sorular
+- Airline Traveling  
+- Application Abuse  
+- Baker's Competition  
+- Beatrice and the Dream Tree  
+- Become as One  
+- Circular Permutation  
+- Continued Fractions  
+- Do you know Expectation  
+- Domino Path  
+- Easy Sum  
+- EDPS  
+- Four Piles  
+- Hack the Coach  
+- Ladder  
+- Magic Wands  
+- New Casino Game  
+- Palindrome Matrix  
+- Raju's Matrix Runs  
+- Secure Elliptic Curve Point Addition  
+- Shailesh's Triplet  
+- Squared Gaps  
+- Stable Power Network  
+- The Twin Occurrence Quest  
+- Visit Egypt  
+- White Kings and Black Warriors  
 
-- Airline Traveling
-- Application Abuse
-- Baker's Competition
-- Beatrice and the Dream Tree
-- Become as One
-- Circular Permutation
-- Continued Fractions
-- Do you know Expectation
-- Domino Path
-- Easy Sum
-- EDPS
-- Four Piles
-- Hack the coach
-- Ladder
-- Magic Wands
-- New Casino Game
-- Palindrome Matrix
-- Raju's Matrix Runs
-- Secure Elliptic Curve Point Addition
-- Shailesh's Triplet
-- Squared Gaps
-- Stable Power Network
-- The Twin Occurrence Quest
-- Visit Egypt
-- White kings and Black warriors
+### ❌ Unsolved Problems
 
-### ❌ Çözülemeyen Sorular
+- Bitonic Sequences (not solved)  
+- Diameter Problem Again (not solved)  
+- Sequence Decomposition (not solved)  
 
-- Bitonic Sequences (not solved)
-- Diameter Problem Again (not solved)
-- Sequence Decomposition (not solved)
+## 📊 Statistics
 
-## 📊 İstatistikler
+- **Total Problems:** 28  
+- **Solved Problems:** 25  
+- **Unsolved Problems:** 3  
+- **Success Rate:** 89.3%  
 
-- **Toplam Soru Sayısı:** 28
-- **Çözülen Soru Sayısı:** 25
-- **Çözülemeyen Soru Sayısı:** 3
-- **Başarı Oranı:** %89.3
+## 📝 Notes
 
-## 📝 Notlar
+- Some problems were partially solved and are marked with the `(not solved)` label.  
+- All solutions were developed during the competition and can be further optimized.  
 
-- Bazı sorular tam olarak çözülememiştir ve `(not solved)` etiketi ile işaretlenmiştir.
-- Çözümler yarışma sırasında geliştirilmiştir ve optimizasyon için daha da geliştirilebilir.
+## 🤝 Contributing
 
-## 🤝 Katkıda Bulunma
+This repository is open source and may serve as a reference for other students participating in IEEE Xtreme competitions.  
 
-Bu repository açık kaynaklıdır ve IEEE Xtreme yarışmasına katılan diğer öğrenciler için referans olabilir. 
+## 📞 Contact
 
-## 📞 İletişim
-
-Türk Hava Kurumu Üniversitesi IEEE Öğrenci Kolu
+**Turkish Aeronautical Association University IEEE Student Branch**
 
 ---
 
-*Bu repository IEEE Xtreme 19 yarışmasında elde edilen çözümleri içermektedir ve eğitim amaçlı paylaşılmıştır.*
+*This repository contains the solutions developed during the IEEE Xtreme 19 competition and is shared for educational purposes.*
